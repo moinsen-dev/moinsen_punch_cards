@@ -1,0 +1,42 @@
+{
+  "decision" : {
+    "decided_at" : "2026-11-10T16:46:41Z",
+    "reason" : "Decided by you",
+    "retired_before" : false,
+    "review_at" : "2027-02-08T16:46:41Z",
+    "source" : "user",
+    "verdict" : "park"
+  },
+  "git" : {
+    "github_url" : "https:\/\/github.com\/moinsen-dev\/moinsen_punch_cards",
+    "has_uncommitted_changes" : false,
+    "is_repo" : true
+  },
+  "project_path" : "\/Users\/udi\/work\/moinsen\/opensource\/moinsen_punch_cards",
+  "pumuckl_version" : 1,
+  "report" : {
+    "accent" : "#FF6B35",
+    "ai_note" : "Ein vielversprechendes Flutter-Projekt mit klarem Fokus – ideal für den nächsten Entwicklungssprung.",
+    "ai_suggestion" : "Starte mit dem Öffnen des Projekts in VS Code und führe `flutter pub get` aus, um die Abhängigkeiten zu aktualisieren.",
+    "effort_to_complete" : 80,
+    "impact" : 20,
+    "overall_gem_score" : 75,
+    "progress" : 60,
+    "re_entry_action" : "Führe `flutter pub get && flutter run` aus, um die App zu starten und den aktuellen Zustand zu prüfen.",
+    "re_entry_effort" : "~30min",
+    "re_entry_why" : "Die App ist vollständig lauffähig und gut strukturiert – der schnellste Weg zum Wiedereinstieg ist das Ausführen und Testen der aktuellen Version.",
+    "recency" : 30,
+    "resumption_ease" : 85,
+    "vision" : "Eine spielerische Einführung in die Lochkartenprogrammierung durch visuelle Bearbeitung und interaktive Lernspiele."
+  },
+  "retired" : true,
+  "scoring" : {
+    "ai_note" : "Ein vielversprechendes Flutter-Projekt mit klarem Fokus – ideal für den nächsten Entwicklungssprung.",
+    "ai_suggestion" : "Starte mit dem Öffnen des Projekts in VS Code und führe `flutter pub get` aus, um die Abhängigkeiten zu aktualisieren.",
+    "effort_to_complete" : 80,
+    "impact" : 20,
+    "overall_gem_score" : 75,
+    "progress" : 60,
+    "recency" : 30
+  }
+}
